@@ -51,6 +51,7 @@
 | [0051-n-queens](https://github.com/MPEC041/leedcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/MPEC041/leedcode/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
+| [0088-merge-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/MPEC041/leedcode/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/MPEC041/leedcode/tree/master/0162-find-peak-element) |
@@ -96,6 +97,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/MPEC041/leedcode/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/MPEC041/leedcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MPEC041/leedcode/tree/master/0217-contains-duplicate) |
@@ -115,6 +117,7 @@
 | [0011-container-with-most-water](https://github.com/MPEC041/leedcode/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MPEC041/leedcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/MPEC041/leedcode/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/MPEC041/leedcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/MPEC041/leedcode/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MPEC041/leedcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
