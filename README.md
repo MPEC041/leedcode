@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/MPEC041/leedcode/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
@@ -12,6 +13,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/MPEC041/leedcode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/MPEC041/leedcode/tree/master/0203-remove-linked-list-elements) |
+| [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/MPEC041/leedcode/tree/master/0234-palindrome-linked-list) |
 ## Tree
 |  |
@@ -176,6 +178,7 @@
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/MPEC041/leedcode/tree/master/0137-single-number-ii) |
+| [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 ## Prefix Sum
 |  |
 | ------- |
