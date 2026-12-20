@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/MPEC041/leedcode/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
@@ -116,6 +117,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/MPEC041/leedcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -247,6 +249,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Combinatorics
 |  |
