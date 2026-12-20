@@ -209,6 +209,7 @@
 ## String
 |  |
 | ------- |
+| [0065-valid-number](https://github.com/MPEC041/leedcode/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/MPEC041/leedcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/MPEC041/leedcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MPEC041/leedcode/tree/master/0344-reverse-string) |
