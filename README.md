@@ -120,6 +120,7 @@
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/MPEC041/leedcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Two Pointers
 |  |
@@ -219,6 +220,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPEC041/leedcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/MPEC041/leedcode/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MPEC041/leedcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/MPEC041/leedcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Design
 |  |
 | ------- |
