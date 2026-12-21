@@ -159,6 +159,7 @@
 | [0148-sort-list](https://github.com/MPEC041/leedcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MPEC041/leedcode/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/MPEC041/leedcode/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/MPEC041/leedcode/tree/master/0191-number-of-1-bits) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Counting
 |  |
@@ -201,6 +202,7 @@
 | ------- |
 | [0137-single-number-ii](https://github.com/MPEC041/leedcode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/MPEC041/leedcode/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/MPEC041/leedcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 ## Prefix Sum
 |  |
