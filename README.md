@@ -59,6 +59,7 @@
 | [0088-merge-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/MPEC041/leedcode/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/MPEC041/leedcode/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/MPEC041/leedcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MPEC041/leedcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/MPEC041/leedcode/tree/master/0169-majority-element) |
@@ -119,6 +120,7 @@
 | [0053-maximum-subarray](https://github.com/MPEC041/leedcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/MPEC041/leedcode/tree/master/0152-maximum-product-subarray) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/MPEC041/leedcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
