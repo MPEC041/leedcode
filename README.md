@@ -37,12 +37,14 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0226-invert-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/MPEC041/leedcode/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
@@ -74,6 +76,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MPEC041/leedcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/MPEC041/leedcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/MPEC041/leedcode/tree/master/0179-largest-number) |
+| [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/MPEC041/leedcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/MPEC041/leedcode/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/MPEC041/leedcode/tree/master/0239-sliding-window-maximum) |
@@ -99,6 +102,7 @@
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
 | [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [1672-richest-customer-wealth](https://github.com/MPEC041/leedcode/tree/master/1672-richest-customer-wealth) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
@@ -284,6 +288,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Search Tree
 |  |
