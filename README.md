@@ -57,6 +57,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/MPEC041/leedcode/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/MPEC041/leedcode/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/MPEC041/leedcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/MPEC041/leedcode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/MPEC041/leedcode/tree/master/0057-insert-interval) |
@@ -126,6 +127,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MPEC041/leedcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/MPEC041/leedcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -138,6 +140,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/MPEC041/leedcode/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MPEC041/leedcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/MPEC041/leedcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/MPEC041/leedcode/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/MPEC041/leedcode/tree/master/0125-valid-palindrome) |
@@ -261,6 +264,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MPEC041/leedcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/MPEC041/leedcode/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0144-binary-tree-preorder-traversal) |
@@ -319,6 +323,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MPEC041/leedcode/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/MPEC041/leedcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Queue
 |  |
