@@ -31,6 +31,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/MPEC041/leedcode/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -62,6 +63,7 @@
 | [0053-maximum-subarray](https://github.com/MPEC041/leedcode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/MPEC041/leedcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
+| [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/MPEC041/leedcode/tree/master/0137-single-number-ii) |
@@ -95,6 +97,7 @@
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
+| [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
 | [1672-richest-customer-wealth](https://github.com/MPEC041/leedcode/tree/master/1672-richest-customer-wealth) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
@@ -239,6 +242,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/MPEC041/leedcode/tree/master/0013-roman-to-integer) |
 | [0065-valid-number](https://github.com/MPEC041/leedcode/tree/master/0065-valid-number) |
+| [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/MPEC041/leedcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/MPEC041/leedcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/MPEC041/leedcode/tree/master/0242-valid-anagram) |
@@ -301,6 +305,7 @@
 | ------- |
 | [0051-n-queens](https://github.com/MPEC041/leedcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/MPEC041/leedcode/tree/master/0052-n-queens-ii) |
+| [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
 ## Algorithm X
 |  |
 | ------- |
