@@ -18,6 +18,7 @@
 | [0203-remove-linked-list-elements](https://github.com/MPEC041/leedcode/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/MPEC041/leedcode/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/MPEC041/leedcode/tree/master/0394-decode-string) |
 ## Tree
 |  |
 | ------- |
@@ -266,6 +267,7 @@
 | [0179-largest-number](https://github.com/MPEC041/leedcode/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/MPEC041/leedcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MPEC041/leedcode/tree/master/0344-reverse-string) |
+| [0394-decode-string](https://github.com/MPEC041/leedcode/tree/master/0394-decode-string) |
 | [0409-longest-palindrome](https://github.com/MPEC041/leedcode/tree/master/0409-longest-palindrome) |
 | [0541-reverse-string-ii](https://github.com/MPEC041/leedcode/tree/master/0541-reverse-string-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPEC041/leedcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -297,6 +299,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/MPEC041/leedcode/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/MPEC041/leedcode/tree/master/0394-decode-string) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [2104-sum-of-subarray-ranges](https://github.com/MPEC041/leedcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Union-Find
