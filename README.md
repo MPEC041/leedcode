@@ -8,6 +8,7 @@
 | [0050-powx-n](https://github.com/MPEC041/leedcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
@@ -383,4 +384,8 @@
 |  |
 | ------- |
 | [0274-h-index](https://github.com/MPEC041/leedcode/tree/master/0274-h-index) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
