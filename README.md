@@ -10,6 +10,7 @@
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
+| [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
@@ -100,6 +101,7 @@
 | [0303-range-sum-query-immutable](https://github.com/MPEC041/leedcode/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/MPEC041/leedcode/tree/master/0349-intersection-of-two-arrays) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
+| [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/MPEC041/leedcode/tree/master/0643-maximum-average-subarray-i) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
@@ -138,6 +140,7 @@
 | [0242-valid-anagram](https://github.com/MPEC041/leedcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/MPEC041/leedcode/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/MPEC041/leedcode/tree/master/0409-longest-palindrome) |
+| [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [1748-sum-of-unique-elements](https://github.com/MPEC041/leedcode/tree/master/1748-sum-of-unique-elements) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
