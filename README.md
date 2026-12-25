@@ -9,6 +9,7 @@
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
@@ -44,6 +45,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/MPEC041/leedcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -52,6 +54,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -243,6 +246,7 @@
 | [0190-reverse-bits](https://github.com/MPEC041/leedcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MPEC041/leedcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
 ## Prefix Sum
 |  |
 | ------- |
