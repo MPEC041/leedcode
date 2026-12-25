@@ -104,6 +104,7 @@
 | [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/MPEC041/leedcode/tree/master/0643-maximum-average-subarray-i) |
+| [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/MPEC041/leedcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -141,6 +142,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/MPEC041/leedcode/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/MPEC041/leedcode/tree/master/0409-longest-palindrome) |
 | [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
+| [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
 | [1748-sum-of-unique-elements](https://github.com/MPEC041/leedcode/tree/master/1748-sum-of-unique-elements) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
@@ -295,6 +297,7 @@
 | [0409-longest-palindrome](https://github.com/MPEC041/leedcode/tree/master/0409-longest-palindrome) |
 | [0541-reverse-string-ii](https://github.com/MPEC041/leedcode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/MPEC041/leedcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
 | [0664-strange-printer](https://github.com/MPEC041/leedcode/tree/master/0664-strange-printer) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPEC041/leedcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/MPEC041/leedcode/tree/master/1768-merge-strings-alternately) |
@@ -422,4 +425,8 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/MPEC041/leedcode/tree/master/0164-maximum-gap) |
+## Trie
+|  |
+| ------- |
+| [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
 <!---LeetCode Topics End-->
