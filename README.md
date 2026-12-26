@@ -118,6 +118,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/MPEC041/leedcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -130,6 +131,7 @@
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
+| [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -146,6 +148,7 @@
 | [1748-sum-of-unique-elements](https://github.com/MPEC041/leedcode/tree/master/1748-sum-of-unique-elements) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -162,6 +165,7 @@
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
