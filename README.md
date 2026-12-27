@@ -109,6 +109,7 @@
 | [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
 | [0661-image-smoother](https://github.com/MPEC041/leedcode/tree/master/0661-image-smoother) |
 | [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
+| [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1035-uncrossed-lines](https://github.com/MPEC041/leedcode/tree/master/1035-uncrossed-lines) |
@@ -155,6 +156,7 @@
 | [0409-longest-palindrome](https://github.com/MPEC041/leedcode/tree/master/0409-longest-palindrome) |
 | [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
+| [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
 | [1748-sum-of-unique-elements](https://github.com/MPEC041/leedcode/tree/master/1748-sum-of-unique-elements) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
@@ -268,6 +270,7 @@
 | [0148-sort-list](https://github.com/MPEC041/leedcode/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/MPEC041/leedcode/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/MPEC041/leedcode/tree/master/0234-palindrome-linked-list) |
+| [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/MPEC041/leedcode/tree/master/0876-middle-of-the-linked-list) |
 ## Bit Manipulation
 |  |
@@ -327,6 +330,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/MPEC041/leedcode/tree/master/0303-range-sum-query-immutable) |
+| [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
 ## Greedy
 |  |
 | ------- |
@@ -462,4 +466,8 @@
 |  |
 | ------- |
 | [1049-last-stone-weight-ii](https://github.com/MPEC041/leedcode/tree/master/1049-last-stone-weight-ii) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
