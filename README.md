@@ -12,6 +12,7 @@
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
 | [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
+| [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3894-traffic-signal-color](https://github.com/MPEC041/leedcode/tree/master/3894-traffic-signal-color) |
@@ -106,6 +107,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/MPEC041/leedcode/tree/master/0643-maximum-average-subarray-i) |
 | [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
+| [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1035-uncrossed-lines](https://github.com/MPEC041/leedcode/tree/master/1035-uncrossed-lines) |
@@ -379,6 +381,7 @@
 | [0051-n-queens](https://github.com/MPEC041/leedcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/MPEC041/leedcode/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
+| [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 ## Algorithm X
 |  |
 | ------- |
