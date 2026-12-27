@@ -14,6 +14,7 @@
 | [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3894-traffic-signal-color](https://github.com/MPEC041/leedcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -136,6 +137,7 @@
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
 | [1094-car-pooling](https://github.com/MPEC041/leedcode/tree/master/1094-car-pooling) |
 | [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/MPEC041/leedcode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -316,6 +318,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MPEC041/leedcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/MPEC041/leedcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/MPEC041/leedcode/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
