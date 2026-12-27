@@ -107,6 +107,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/MPEC041/leedcode/tree/master/0643-maximum-average-subarray-i) |
 | [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
+| [0661-image-smoother](https://github.com/MPEC041/leedcode/tree/master/0661-image-smoother) |
 | [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -131,6 +132,7 @@
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
 | [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
+| [0661-image-smoother](https://github.com/MPEC041/leedcode/tree/master/0661-image-smoother) |
 | [1672-richest-customer-wealth](https://github.com/MPEC041/leedcode/tree/master/1672-richest-customer-wealth) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
