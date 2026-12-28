@@ -110,6 +110,7 @@
 | [0661-image-smoother](https://github.com/MPEC041/leedcode/tree/master/0661-image-smoother) |
 | [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 | [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
+| [0764-largest-plus-sign](https://github.com/MPEC041/leedcode/tree/master/0764-largest-plus-sign) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1035-uncrossed-lines](https://github.com/MPEC041/leedcode/tree/master/1035-uncrossed-lines) |
@@ -192,6 +193,7 @@
 | [0213-house-robber-ii](https://github.com/MPEC041/leedcode/tree/master/0213-house-robber-ii) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
 | [0664-strange-printer](https://github.com/MPEC041/leedcode/tree/master/0664-strange-printer) |
+| [0764-largest-plus-sign](https://github.com/MPEC041/leedcode/tree/master/0764-largest-plus-sign) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1035-uncrossed-lines](https://github.com/MPEC041/leedcode/tree/master/1035-uncrossed-lines) |
 | [1049-last-stone-weight-ii](https://github.com/MPEC041/leedcode/tree/master/1049-last-stone-weight-ii) |
