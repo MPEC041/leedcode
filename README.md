@@ -111,6 +111,7 @@
 | [0661-image-smoother](https://github.com/MPEC041/leedcode/tree/master/0661-image-smoother) |
 | [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 | [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
+| [0729-my-calendar-i](https://github.com/MPEC041/leedcode/tree/master/0729-my-calendar-i) |
 | [0764-largest-plus-sign](https://github.com/MPEC041/leedcode/tree/master/0764-largest-plus-sign) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -261,6 +262,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/MPEC041/leedcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0400-nth-digit](https://github.com/MPEC041/leedcode/tree/master/0400-nth-digit) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0729-my-calendar-i](https://github.com/MPEC041/leedcode/tree/master/0729-my-calendar-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Linked List
@@ -341,6 +343,7 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/MPEC041/leedcode/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
+| [0729-my-calendar-i](https://github.com/MPEC041/leedcode/tree/master/0729-my-calendar-i) |
 ## Greedy
 |  |
 | ------- |
@@ -439,6 +442,7 @@
 ## Ordered Set
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/MPEC041/leedcode/tree/master/0729-my-calendar-i) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 ## Counting Sort
 |  |
@@ -480,4 +484,8 @@
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
+## Segment Tree
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/MPEC041/leedcode/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
