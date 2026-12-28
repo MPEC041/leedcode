@@ -197,6 +197,7 @@
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1035-uncrossed-lines](https://github.com/MPEC041/leedcode/tree/master/1035-uncrossed-lines) |
 | [1049-last-stone-weight-ii](https://github.com/MPEC041/leedcode/tree/master/1049-last-stone-weight-ii) |
+| [1416-restore-the-array](https://github.com/MPEC041/leedcode/tree/master/1416-restore-the-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/MPEC041/leedcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
@@ -326,6 +327,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/MPEC041/leedcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
 | [0664-strange-printer](https://github.com/MPEC041/leedcode/tree/master/0664-strange-printer) |
+| [1416-restore-the-array](https://github.com/MPEC041/leedcode/tree/master/1416-restore-the-array) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPEC041/leedcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/MPEC041/leedcode/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MPEC041/leedcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
