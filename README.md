@@ -131,6 +131,7 @@
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MPEC041/leedcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MPEC041/leedcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3649-number-of-perfect-pairs](https://github.com/MPEC041/leedcode/tree/master/3649-number-of-perfect-pairs) |
 | [3731-find-missing-elements](https://github.com/MPEC041/leedcode/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
@@ -168,6 +169,7 @@
 | [1748-sum-of-unique-elements](https://github.com/MPEC041/leedcode/tree/master/1748-sum-of-unique-elements) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MPEC041/leedcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/MPEC041/leedcode/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -187,6 +189,7 @@
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1094-car-pooling](https://github.com/MPEC041/leedcode/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MPEC041/leedcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3649-number-of-perfect-pairs](https://github.com/MPEC041/leedcode/tree/master/3649-number-of-perfect-pairs) |
 | [3731-find-missing-elements](https://github.com/MPEC041/leedcode/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
