@@ -132,6 +132,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/MPEC041/leedcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3011-find-if-array-can-be-sorted](https://github.com/MPEC041/leedcode/tree/master/3011-find-if-array-can-be-sorted) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MPEC041/leedcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MPEC041/leedcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -192,6 +193,7 @@
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1094-car-pooling](https://github.com/MPEC041/leedcode/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3011-find-if-array-can-be-sorted](https://github.com/MPEC041/leedcode/tree/master/3011-find-if-array-can-be-sorted) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/MPEC041/leedcode/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MPEC041/leedcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3649-number-of-perfect-pairs](https://github.com/MPEC041/leedcode/tree/master/3649-number-of-perfect-pairs) |
@@ -305,6 +307,7 @@
 | [0191-number-of-1-bits](https://github.com/MPEC041/leedcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
+| [3011-find-if-array-can-be-sorted](https://github.com/MPEC041/leedcode/tree/master/3011-find-if-array-can-be-sorted) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MPEC041/leedcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
 |  |
