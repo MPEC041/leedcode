@@ -131,6 +131,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MPEC041/leedcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/MPEC041/leedcode/tree/master/2104-sum-of-subarray-ranges) |
+| [2860-happy-students](https://github.com/MPEC041/leedcode/tree/master/2860-happy-students) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3011-find-if-array-can-be-sorted](https://github.com/MPEC041/leedcode/tree/master/3011-find-if-array-can-be-sorted) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -193,6 +194,7 @@
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1094-car-pooling](https://github.com/MPEC041/leedcode/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2860-happy-students](https://github.com/MPEC041/leedcode/tree/master/2860-happy-students) |
 | [3011-find-if-array-can-be-sorted](https://github.com/MPEC041/leedcode/tree/master/3011-find-if-array-can-be-sorted) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/MPEC041/leedcode/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/MPEC041/leedcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -520,4 +522,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MPEC041/leedcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Enumeration
+|  |
+| ------- |
+| [2860-happy-students](https://github.com/MPEC041/leedcode/tree/master/2860-happy-students) |
 <!---LeetCode Topics End-->
