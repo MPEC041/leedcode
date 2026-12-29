@@ -16,6 +16,7 @@
 | [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3649-number-of-perfect-pairs](https://github.com/MPEC041/leedcode/tree/master/3649-number-of-perfect-pairs) |
 | [3894-traffic-signal-color](https://github.com/MPEC041/leedcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
@@ -130,6 +131,7 @@
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MPEC041/leedcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MPEC041/leedcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3649-number-of-perfect-pairs](https://github.com/MPEC041/leedcode/tree/master/3649-number-of-perfect-pairs) |
 | [3731-find-missing-elements](https://github.com/MPEC041/leedcode/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/MPEC041/leedcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -185,6 +187,7 @@
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
 | [1094-car-pooling](https://github.com/MPEC041/leedcode/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MPEC041/leedcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3649-number-of-perfect-pairs](https://github.com/MPEC041/leedcode/tree/master/3649-number-of-perfect-pairs) |
 | [3731-find-missing-elements](https://github.com/MPEC041/leedcode/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
@@ -234,6 +237,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/MPEC041/leedcode/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/MPEC041/leedcode/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MPEC041/leedcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3649-number-of-perfect-pairs](https://github.com/MPEC041/leedcode/tree/master/3649-number-of-perfect-pairs) |
 ## Divide and Conquer
 |  |
 | ------- |
