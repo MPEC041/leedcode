@@ -111,6 +111,7 @@
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/MPEC041/leedcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0414-third-maximum-number](https://github.com/MPEC041/leedcode/tree/master/0414-third-maximum-number) |
 | [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
+| [0494-target-sum](https://github.com/MPEC041/leedcode/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/MPEC041/leedcode/tree/master/0643-maximum-average-subarray-i) |
 | [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
@@ -217,6 +218,7 @@
 | [0152-maximum-product-subarray](https://github.com/MPEC041/leedcode/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/MPEC041/leedcode/tree/master/0213-house-robber-ii) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
+| [0494-target-sum](https://github.com/MPEC041/leedcode/tree/master/0494-target-sum) |
 | [0664-strange-printer](https://github.com/MPEC041/leedcode/tree/master/0664-strange-printer) |
 | [0764-largest-plus-sign](https://github.com/MPEC041/leedcode/tree/master/0764-largest-plus-sign) |
 | [0975-odd-even-jump](https://github.com/MPEC041/leedcode/tree/master/0975-odd-even-jump) |
@@ -429,6 +431,7 @@
 | [0051-n-queens](https://github.com/MPEC041/leedcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/MPEC041/leedcode/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/MPEC041/leedcode/tree/master/0079-word-search) |
+| [0494-target-sum](https://github.com/MPEC041/leedcode/tree/master/0494-target-sum) |
 | [0679-24-game](https://github.com/MPEC041/leedcode/tree/master/0679-24-game) |
 ## Algorithm X
 |  |
@@ -505,10 +508,12 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0494-target-sum](https://github.com/MPEC041/leedcode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/MPEC041/leedcode/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0494-target-sum](https://github.com/MPEC041/leedcode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/MPEC041/leedcode/tree/master/1049-last-stone-weight-ii) |
 ## Hash Function
 |  |
