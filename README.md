@@ -108,6 +108,7 @@
 | [0303-range-sum-query-immutable](https://github.com/MPEC041/leedcode/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/MPEC041/leedcode/tree/master/0349-intersection-of-two-arrays) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/MPEC041/leedcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MPEC041/leedcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/MPEC041/leedcode/tree/master/0643-maximum-average-subarray-i) |
@@ -442,6 +443,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MPEC041/leedcode/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/MPEC041/leedcode/tree/master/0239-sliding-window-maximum) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/MPEC041/leedcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [1094-car-pooling](https://github.com/MPEC041/leedcode/tree/master/1094-car-pooling) |
 ## Tournament Sort
 |  |
