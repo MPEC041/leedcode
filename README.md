@@ -188,6 +188,7 @@
 | [0648-replace-words](https://github.com/MPEC041/leedcode/tree/master/0648-replace-words) |
 | [0705-design-hashset](https://github.com/MPEC041/leedcode/tree/master/0705-design-hashset) |
 | [1748-sum-of-unique-elements](https://github.com/MPEC041/leedcode/tree/master/1748-sum-of-unique-elements) |
+| [1763-longest-nice-substring](https://github.com/MPEC041/leedcode/tree/master/1763-longest-nice-substring) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MPEC041/leedcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/MPEC041/leedcode/tree/master/2262-total-appeal-of-a-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/MPEC041/leedcode/tree/master/2965-find-missing-and-repeated-values) |
@@ -286,6 +287,7 @@
 | [0372-super-pow](https://github.com/MPEC041/leedcode/tree/master/0372-super-pow) |
 | [0912-sort-an-array](https://github.com/MPEC041/leedcode/tree/master/0912-sort-an-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1763-longest-nice-substring](https://github.com/MPEC041/leedcode/tree/master/1763-longest-nice-substring) |
 ## Counting
 |  |
 | ------- |
@@ -338,6 +340,7 @@
 | [0191-number-of-1-bits](https://github.com/MPEC041/leedcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
+| [1763-longest-nice-substring](https://github.com/MPEC041/leedcode/tree/master/1763-longest-nice-substring) |
 | [3011-find-if-array-can-be-sorted](https://github.com/MPEC041/leedcode/tree/master/3011-find-if-array-can-be-sorted) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/MPEC041/leedcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
@@ -360,6 +363,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/MPEC041/leedcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/MPEC041/leedcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPEC041/leedcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1763-longest-nice-substring](https://github.com/MPEC041/leedcode/tree/master/1763-longest-nice-substring) |
 ## Interactive
 |  |
 | ------- |
@@ -385,6 +389,7 @@
 | [0722-remove-comments](https://github.com/MPEC041/leedcode/tree/master/0722-remove-comments) |
 | [1416-restore-the-array](https://github.com/MPEC041/leedcode/tree/master/1416-restore-the-array) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPEC041/leedcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1763-longest-nice-substring](https://github.com/MPEC041/leedcode/tree/master/1763-longest-nice-substring) |
 | [1768-merge-strings-alternately](https://github.com/MPEC041/leedcode/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MPEC041/leedcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MPEC041/leedcode/tree/master/2053-kth-distinct-string-in-an-array) |
