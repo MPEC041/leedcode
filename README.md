@@ -10,6 +10,7 @@
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
+| [0372-super-pow](https://github.com/MPEC041/leedcode/tree/master/0372-super-pow) |
 | [0400-nth-digit](https://github.com/MPEC041/leedcode/tree/master/0400-nth-digit) |
 | [0447-number-of-boomerangs](https://github.com/MPEC041/leedcode/tree/master/0447-number-of-boomerangs) |
 | [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
@@ -271,6 +272,7 @@
 | [0169-majority-element](https://github.com/MPEC041/leedcode/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/MPEC041/leedcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MPEC041/leedcode/tree/master/0191-number-of-1-bits) |
+| [0372-super-pow](https://github.com/MPEC041/leedcode/tree/master/0372-super-pow) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MPEC041/leedcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Counting
 |  |
@@ -550,4 +552,12 @@
 |  |
 | ------- |
 | [2860-happy-students](https://github.com/MPEC041/leedcode/tree/master/2860-happy-students) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/MPEC041/leedcode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/MPEC041/leedcode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
