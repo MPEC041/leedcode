@@ -9,6 +9,7 @@
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0223-rectangle-area](https://github.com/MPEC041/leedcode/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
+| [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
 | [0372-super-pow](https://github.com/MPEC041/leedcode/tree/master/0372-super-pow) |
@@ -66,6 +67,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/MPEC041/leedcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MPEC041/leedcode/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
 | [0672-bulb-switcher-ii](https://github.com/MPEC041/leedcode/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
@@ -234,6 +236,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MPEC041/leedcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/MPEC041/leedcode/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/MPEC041/leedcode/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
 | [0494-target-sum](https://github.com/MPEC041/leedcode/tree/master/0494-target-sum) |
 | [0664-strange-printer](https://github.com/MPEC041/leedcode/tree/master/0664-strange-printer) |
@@ -546,6 +549,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
 | [0494-target-sum](https://github.com/MPEC041/leedcode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/MPEC041/leedcode/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -590,4 +594,8 @@
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/MPEC041/leedcode/tree/master/0223-rectangle-area) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
