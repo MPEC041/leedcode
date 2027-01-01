@@ -9,6 +9,7 @@
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0223-rectangle-area](https://github.com/MPEC041/leedcode/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/MPEC041/leedcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/MPEC041/leedcode/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
@@ -174,6 +175,7 @@
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/MPEC041/leedcode/tree/master/0059-spiral-matrix-ii) |
+| [0258-add-digits](https://github.com/MPEC041/leedcode/tree/master/0258-add-digits) |
 | [1094-car-pooling](https://github.com/MPEC041/leedcode/tree/master/1094-car-pooling) |
 | [3842-toggle-light-bulbs](https://github.com/MPEC041/leedcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/MPEC041/leedcode/tree/master/3894-traffic-signal-color) |
@@ -617,4 +619,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/MPEC041/leedcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
