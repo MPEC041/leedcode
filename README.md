@@ -308,6 +308,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MPEC041/leedcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/MPEC041/leedcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/MPEC041/leedcode/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/MPEC041/leedcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/MPEC041/leedcode/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/MPEC041/leedcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0400-nth-digit](https://github.com/MPEC041/leedcode/tree/master/0400-nth-digit) |
@@ -367,6 +368,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/MPEC041/leedcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/MPEC041/leedcode/tree/master/0374-guess-number-higher-or-lower) |
 ## String
 |  |
