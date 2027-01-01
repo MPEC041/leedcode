@@ -9,6 +9,7 @@
 | [0070-climbing-stairs](https://github.com/MPEC041/leedcode/tree/master/0070-climbing-stairs) |
 | [0223-rectangle-area](https://github.com/MPEC041/leedcode/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/MPEC041/leedcode/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
