@@ -11,6 +11,7 @@
 | [0231-power-of-two](https://github.com/MPEC041/leedcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/MPEC041/leedcode/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
+| [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/MPEC041/leedcode/tree/master/0368-largest-divisible-subset) |
 | [0372-super-pow](https://github.com/MPEC041/leedcode/tree/master/0372-super-pow) |
@@ -524,6 +525,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/MPEC041/leedcode/tree/master/0319-bulb-switcher) |
 ## Bucket Sort
 |  |
@@ -599,4 +601,20 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/MPEC041/leedcode/tree/master/0279-perfect-squares) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/MPEC041/leedcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
